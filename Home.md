@@ -6,4 +6,4 @@ This wiki is the main source of documentation for **developers** working with (o
 
 * About
 * Road Map
-* Setup Guide (TR)
+* Setup Guide EN [\[TR\]](https://github.com/6o1/lynx-server/wiki/Kurulum-K%C4%B1lavuzu)
