@@ -1,4 +1,4 @@
-Welcome to the **Lynx** - the open source client management platform powered by [MongoDB](https://www.mongodb.com/), [ElasticSearch](https://www.elastic.co/), [RabbitMQ](https://www.rabbitmq.com/) and [Spring](https://spring.io/).
+Welcome to the **Lynx** - the open source client management and monitoring platform powered by [MongoDB](https://www.mongodb.com/), [ElasticSearch](https://www.elastic.co/), [RabbitMQ](https://www.rabbitmq.com/) and [Spring](https://spring.io/).
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the Lynx project.
 
